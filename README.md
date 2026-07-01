@@ -1,6 +1,7 @@
 # Welcome to the Integrating With HubSpot I: Foundations Practicum
 
 This repository is for the Integrating With HubSpot I: Foundations course. This practicum is one of two requirements for receiving your Integrating With HubSpot I: Foundations certification. You must also take the exam and receive a passing grade (at least 75%).
+-----Attention----- We are learning how to make changes to the test repository via GitHub and Visual Studio to complete the HubSpot certification. This repository is for the course Integrating with HubSpot I: Fundamentals. This practical exercise is one of the two requirements to receive your Integrating with HubSpot I: Fundamentals certification. You also need to take the exam and obtain a passing grade (at least 75%).
 
 To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
 
